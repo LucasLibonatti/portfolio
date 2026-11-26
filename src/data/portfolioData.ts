@@ -18,7 +18,7 @@ export interface ProjectItem {
   liveUrl?: string;
   githubUrl?: string;
   previewImage?: string;
-  customPreview?: 'entrevistai' | 'portfolio';
+  customPreview?: 'entrevistai';
   description: string;
   stack: string[];
   primaryLabel: string;
@@ -152,20 +152,6 @@ export const PROJECTS: ProjectItem[] = [
     primaryLabel: 'Conversar Sobre',
     secondaryLabel: 'Em Desenvolvimento',
     isConfidentialOrDev: true,
-  },
-  {
-    id: 'portfolio',
-    title: 'Portfólio',
-    category: 'Projeto Frontend',
-    dateTag: 'NOV-2K26',
-    urlLabel: 'github.com/LucasLibonatti/portfolio',
-    githubUrl: 'https://github.com/LucasLibonatti/portfolio',
-    customPreview: 'portfolio',
-    description:
-      'Portfólio cyber-glass com campo estelar Three.js de 3.200 partículas, linha do tempo LERP, animações Framer Motion e visualização integrada de currículo PDF.',
-    stack: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS', 'Three.js', 'Framer Motion'],
-    primaryLabel: 'Falar Comigo',
-    secondaryLabel: 'GitHub',
   },
 ];
 

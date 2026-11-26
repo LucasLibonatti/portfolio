@@ -1,53 +1,40 @@
 import { motion } from 'framer-motion';
-import { ArrowUpRight, Eye, Github, Lock, Mic, Sparkles, Video } from 'lucide-react';
+import { ArrowUpRight, Eye, Github, Lock, Mic, Video } from 'lucide-react';
 import { PROJECTS, type ProjectItem } from '../data/portfolioData';
 
 function CustomMockupCanvas({ type }: { type: ProjectItem['customPreview'] }) {
-  if (type === 'entrevistai') {
-    return (
-      <div className="w-full h-full bg-[#090d16] p-4 flex flex-col justify-between text-left select-none">
-        <div className="flex items-center justify-between text-[11px] text-purple-300/90">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-purple-500/20 border border-purple-400/40 text-purple-200 font-semibold">
-            <Video className="w-3 h-3" /> Em Desenvolvimento · Meet IA
-          </span>
-          <span className="text-amber-300 font-mono font-semibold">Preview Conceito</span>
-        </div>
-
-        <div className="grid grid-cols-2 gap-2.5 my-2 flex-1">
-          <div className="rounded-lg bg-[#121829] border border-white/10 flex flex-col items-center justify-center p-2">
-            <div className="w-9 h-9 rounded-full bg-purple-500/25 border border-purple-400/50 flex items-center justify-center text-purple-200 font-bold text-xs mb-1">
-              IA
-            </div>
-            <span className="text-[10px] text-gray-300">Tech Recruiter / Sênior</span>
-          </div>
-          <div className="rounded-lg bg-[#121829] border border-white/10 flex flex-col items-center justify-center p-2">
-            <div className="w-9 h-9 rounded-full bg-sky-500/20 border border-sky-400/40 flex items-center justify-center text-sky-200 mb-1">
-              <Mic className="w-4 h-4" />
-            </div>
-            <span className="text-[10px] text-gray-300">Whisper STT + Lip-Sync</span>
-          </div>
-        </div>
-
-        <div className="h-2 rounded-full bg-white/10 overflow-hidden flex">
-          <div className="w-[45%] bg-emerald-400" />
-          <div className="w-[30%] bg-sky-400" />
-          <div className="w-[15%] bg-amber-400" />
-          <div className="w-[10%] bg-rose-500" />
-        </div>
-      </div>
-    );
-  }
+  if (type !== 'entrevistai') return null;
 
   return (
-    <div className="w-full h-full bg-gradient-to-br from-[#090910] via-[#140b24] to-[#0b0b0b] p-4 flex flex-col items-center justify-center text-center select-none relative overflow-hidden">
-      <div className="absolute inset-0 opacity-30 bg-[radial-gradient(#a855f7_1px,transparent_1px)] [background-size:16px_16px]" />
-      <Sparkles className="w-6 h-6 text-purple-400 mb-2 relative z-10" />
-      <p className="font-['VALORANT','Inter',sans-serif] text-lg tracking-wider text-purple-400 relative z-10">
-        PORTFÓLIO
-      </p>
-      <p className="text-[11px] text-gray-300 mt-1 relative z-10">
-        3.200 estrelas WebGL · Cyber-Glass · PT-BR
-      </p>
+    <div className="w-full h-full bg-[#090d16] p-4 flex flex-col justify-between text-left select-none">
+      <div className="flex items-center justify-between text-[11px] text-purple-300/90">
+        <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-purple-500/20 border border-purple-400/40 text-purple-200 font-semibold">
+          <Video className="w-3 h-3" /> Em Desenvolvimento · Meet IA
+        </span>
+        <span className="text-amber-300 font-mono font-semibold">Preview Conceito</span>
+      </div>
+
+      <div className="grid grid-cols-2 gap-2.5 my-2 flex-1">
+        <div className="rounded-lg bg-[#121829] border border-white/10 flex flex-col items-center justify-center p-2">
+          <div className="w-9 h-9 rounded-full bg-purple-500/25 border border-purple-400/50 flex items-center justify-center text-purple-200 font-bold text-xs mb-1">
+            IA
+          </div>
+          <span className="text-[10px] text-gray-300">Tech Recruiter / Sênior</span>
+        </div>
+        <div className="rounded-lg bg-[#121829] border border-white/10 flex flex-col items-center justify-center p-2">
+          <div className="w-9 h-9 rounded-full bg-sky-500/20 border border-sky-400/40 flex items-center justify-center text-sky-200 mb-1">
+            <Mic className="w-4 h-4" />
+          </div>
+          <span className="text-[10px] text-gray-300">Whisper STT + Lip-Sync</span>
+        </div>
+      </div>
+
+      <div className="h-2 rounded-full bg-white/10 overflow-hidden flex">
+        <div className="w-[45%] bg-emerald-400" />
+        <div className="w-[30%] bg-sky-400" />
+        <div className="w-[15%] bg-amber-400" />
+        <div className="w-[10%] bg-rose-500" />
+      </div>
     </div>
   );
 }
