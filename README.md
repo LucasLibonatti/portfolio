@@ -1,4 +1,4 @@
-# Portfólio — Lucas Alexander Libonatti (Luska)
+# Portfólio — Lucas Alexander Libonatti
 
 Portfólio pessoal desenvolvido em **React, Vite, TypeScript e Tailwind CSS**, com estética cyber-glass escura, campo estelar 3D em **Three.js**, animações com **Framer Motion** e arquitetura modular.
 

@@ -98,7 +98,7 @@ export function Hero({ ready, onOpenResume }: HeroProps) {
           transition={{ duration: 0.85, delay: 0.25 }}
           className="main-title"
         >
-          <span className="sr-only">Lucas Alexander Libonatti (Luska) - Desenvolvedor Full-Stack &amp; IA</span>
+          <span className="sr-only">Lucas Alexander Libonatti - Desenvolvedor Full-Stack &amp; IA</span>
           <span className="purple-text" aria-hidden="true">
             {displayedText}
             <span className="inline-block w-[3px] h-[0.85em] bg-[#a855f7] ml-2 align-middle animate-pulse" />
@@ -111,7 +111,7 @@ export function Hero({ ready, onOpenResume }: HeroProps) {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="year"
         >
-          Lucas Alexander Libonatti (Luska) | Ciência da Computação · 4º Semestre
+          Lucas Alexander Libonatti | Ciência da Computação · 4º Semestre
         </motion.p>
 
         <motion.div

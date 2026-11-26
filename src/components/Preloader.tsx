@@ -24,7 +24,7 @@ export function Preloader({ onComplete }: PreloaderProps) {
   );
 
   useEffect(() => {
-    if (sessionStorage.getItem('luska_portfolio_visited')) {
+    if (sessionStorage.getItem('portfolio_visited')) {
       setLoaded(true);
       onComplete();
       return;
@@ -36,7 +36,7 @@ export function Preloader({ onComplete }: PreloaderProps) {
     let rafId = 0;
 
     const finish = () => {
-      sessionStorage.setItem('luska_portfolio_visited', 'true');
+      sessionStorage.setItem('portfolio_visited', 'true');
       document.body.classList.remove('preloader-active');
       setLoaded(true);
       onComplete();
@@ -63,7 +63,7 @@ export function Preloader({ onComplete }: PreloaderProps) {
   }, [onComplete]);
 
   const handleSkip = () => {
-    sessionStorage.setItem('luska_portfolio_visited', 'true');
+    sessionStorage.setItem('portfolio_visited', 'true');
     document.body.classList.remove('preloader-active');
     setLoaded(true);
     onComplete();

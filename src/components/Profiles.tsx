@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Github, Globe, Linkedin, Mail } from 'lucide-react';
+import { Github, Linkedin, Mail } from 'lucide-react';
 import { PROFILE_LINKS, type ProfileLinkItem } from '../data/portfolioData';
 
 function renderProfileIcon(type: ProfileLinkItem['iconType']) {
@@ -8,8 +8,6 @@ function renderProfileIcon(type: ProfileLinkItem['iconType']) {
       return <Linkedin className="w-8 h-8 text-[#0077b5]" />;
     case 'github':
       return <Github className="w-8 h-8 text-white" />;
-    case 'globe':
-      return <Globe className="w-8 h-8 text-purple-400" />;
     case 'mail':
     default:
       return <Mail className="w-8 h-8 text-rose-400" />;

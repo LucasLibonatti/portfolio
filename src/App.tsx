@@ -2,7 +2,6 @@ import { useCallback, useState } from 'react';
 import { About } from './components/About';
 import { Certifications } from './components/Certifications';
 import { Contact } from './components/Contact';
-import { CustomCursor } from './components/CustomCursor';
 import { Experience } from './components/Experience';
 import { Footer } from './components/Footer';
 import { Hero } from './components/Hero';
@@ -28,7 +27,6 @@ export function App() {
       <ScrollProgressBar />
       <Navbar />
       <Preloader onComplete={handlePreloaderComplete} />
-      <CustomCursor />
       <StarfieldBackground />
 
       <Hero ready={preloaderDone} onOpenResume={() => setResumeOpen(true)} />

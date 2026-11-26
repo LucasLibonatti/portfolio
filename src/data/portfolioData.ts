@@ -18,7 +18,7 @@ export interface ProjectItem {
   liveUrl?: string;
   githubUrl?: string;
   previewImage?: string;
-  customPreview?: 'entrevistai' | 'jarvis' | 'devhq';
+  customPreview?: 'entrevistai' | 'portfolio';
   description: string;
   stack: string[];
   primaryLabel: string;
@@ -50,7 +50,7 @@ export interface ProfileLinkItem {
   name: string;
   actionLabel: string;
   url: string;
-  iconType: 'linkedin' | 'github' | 'globe' | 'mail';
+  iconType: 'linkedin' | 'github' | 'mail';
 }
 
 export interface ContactPersona {
@@ -81,39 +81,26 @@ export const NAV_ITEMS = [
 
 export const EXPERIENCES: ExperienceItem[] = [
   {
-    id: 'kantro-bb',
+    id: 'banco-do-brasil',
     number: '01',
-    company: 'Banco do Brasil · Atendimento Estilo (TJSP) — Kantro',
+    company: 'Banco do Brasil · Atendimento Estilo (TJSP)',
     role: 'Recepcionista Corporativo',
-    period: 'JUN 2026 – ATUAL',
-    badge: 'BB Estilo · Kantro',
+    period: 'JAN 2026 – ATUAL',
+    badge: 'BB Estilo · TJSP',
     side: 'left',
     bullets: [
-      'Atendimento presencial e telefônico de alto padrão a magistrados, clientes Estilo e colaboradores no posto do TJSP, organizando controle de acesso e fluxo.',
-      'Apoio operacional na entrega e retirada controlada de cartões, cheques e documentos com discrição e precisão; mantido no posto após transição de contrato.',
-    ],
-  },
-  {
-    id: 'plataforma-bb',
-    number: '02',
-    company: 'Banco do Brasil · Posto TJSP — Plataforma',
-    role: 'Recepcionista Corporativo',
-    period: 'JAN 2026 – JUN 2026',
-    badge: 'BB Estilo · Plataforma',
-    side: 'right',
-    bullets: [
-      'Início da atuação corporativa em ambiente bancário de alta exigência no Tribunal de Justiça de São Paulo (Conde de Sarzedas, 38).',
-      'Recepção, triagem de demandas internas, esclarecimento de dúvidas e direcionamento ágil de atendimentos.',
+      'Atendimento presencial e telefônico de alto padrão a magistrados, clientes Estilo e colaboradores no posto do TJSP (Conde de Sarzedas, 38), organizando controle de acesso, triagem e fluxo de demandas.',
+      'Apoio operacional junto à agência bancária na entrega controlada de cartões, cheques e documentos com discrição; mantido no posto na transição contratual da Plataforma para a Kantro (Jun/2026).',
     ],
   },
   {
     id: 'cruzeiro-do-sul',
-    number: '03',
+    number: '02',
     company: 'Universidade Cruzeiro do Sul',
     role: 'Bacharelado em Ciência da Computação (4º Semestre)',
     period: 'JAN 2025 – DEZ 2028',
     badge: 'Média Global 8,5',
-    side: 'left',
+    side: 'right',
     bullets: [
       'Formação noturna com foco prático em Estruturas de Dados, Programação Orientada a Objetos, Banco de Dados, Análise e Projeto de Sistemas, Engenharia de Software e Redes.',
       'Liderança técnica e arquitetura Full-Stack no Projeto HUB 2 (Scrum Team 14), dando origem à plataforma OmniLearn em produção.',
@@ -155,41 +142,27 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: 'entrevistai',
     title: 'EntrevistAI',
-    category: 'Simulador de Entrevistas IA',
+    category: 'Em Desenvolvimento · Simulador IA',
     dateTag: 'EM DEV',
     urlLabel: 'entrevistai://em-desenvolvimento',
     customPreview: 'entrevistai',
     description:
-      'Simulador imersivo estilo Google Meet com 4 personas de entrevistadores de IA, base modelada em 20 entrevistas reais em PT-BR e relatório pós-entrevista estilo Chess.com.',
+      'Projeto em desenvolvimento: simulador imersivo estilo Google Meet com 4 personas de entrevistadores de IA, base modelada em 20 entrevistas reais em PT-BR e relatório pós-entrevista estilo Chess.com.',
     stack: ['React', 'TypeScript', 'Hono', 'Groq Whisper', 'Llama 3.3', 'WebRTC', 'Vitest'],
     primaryLabel: 'Conversar Sobre',
     secondaryLabel: 'Em Desenvolvimento',
     isConfidentialOrDev: true,
   },
   {
-    id: 'jarvis',
-    title: 'J.A.R.V.I.S. — Segundo Cérebro',
-    category: 'Automação Local & CLI',
-    dateTag: 'ATIVO',
-    urlLabel: 'local://jarvis-obsidian-gateway',
-    customPreview: 'jarvis',
-    description:
-      'Assistente pessoal de voz no Windows conectando Python, gateway local do Claude Code, síntese de fala ElevenLabs e integração direta ao vault Markdown do Obsidian.',
-    stack: ['Python', 'Claude Code', 'ElevenLabs', 'Obsidian', 'Automação Windows'],
-    primaryLabel: 'Saiba Mais',
-    secondaryLabel: 'Uso Local',
-    isConfidentialOrDev: true,
-  },
-  {
-    id: 'devhq-portfolio',
-    title: 'Portfólio Interativo 3D',
+    id: 'portfolio',
+    title: 'Portfólio',
     category: 'Projeto Frontend',
     dateTag: 'NOV-2K26',
-    urlLabel: 'github.com/LucasLibonatti/portfolio-lucas-libonatti',
-    githubUrl: 'https://github.com/LucasLibonatti/portfolio-lucas-libonatti',
-    customPreview: 'devhq',
+    urlLabel: 'github.com/LucasLibonatti/portfolio',
+    githubUrl: 'https://github.com/LucasLibonatti/portfolio',
+    customPreview: 'portfolio',
     description:
-      'Portfólio cyber-glass com campo estelar Three.js de 3.200 partículas, linha do tempo LERP, cursor customizado, animações Framer Motion e visualização integrada de currículo PDF.',
+      'Portfólio cyber-glass com campo estelar Three.js de 3.200 partículas, linha do tempo LERP, animações Framer Motion e visualização integrada de currículo PDF.',
     stack: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS', 'Three.js', 'Framer Motion'],
     primaryLabel: 'Falar Comigo',
     secondaryLabel: 'GitHub',
@@ -291,13 +264,6 @@ export const PROFILE_LINKS: ProfileLinkItem[] = [
     actionLabel: 'COMMITAR',
     url: 'https://github.com/lucaslibonatti',
     iconType: 'github',
-  },
-  {
-    id: 'omnilearn-live',
-    name: 'OmniLearn',
-    actionLabel: 'VER DEMO',
-    url: 'https://educacao-eficiente.vercel.app/',
-    iconType: 'globe',
   },
   {
     id: 'email',

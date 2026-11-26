@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ArrowUpRight, Eye, Github, Lock, Mic, Sparkles, Terminal, Video } from 'lucide-react';
+import { ArrowUpRight, Eye, Github, Lock, Mic, Sparkles, Video } from 'lucide-react';
 import { PROJECTS, type ProjectItem } from '../data/portfolioData';
 
 function CustomMockupCanvas({ type }: { type: ProjectItem['customPreview'] }) {
@@ -7,10 +7,10 @@ function CustomMockupCanvas({ type }: { type: ProjectItem['customPreview'] }) {
     return (
       <div className="w-full h-full bg-[#090d16] p-4 flex flex-col justify-between text-left select-none">
         <div className="flex items-center justify-between text-[11px] text-purple-300/90">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-purple-500/15 border border-purple-500/30">
-            <Video className="w-3 h-3" /> Simulação Meet · Persona: O Desafiador
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-purple-500/20 border border-purple-400/40 text-purple-200 font-semibold">
+            <Video className="w-3 h-3" /> Em Desenvolvimento · Meet IA
           </span>
-          <span className="text-emerald-400 font-mono font-semibold">Precisão: 88%</span>
+          <span className="text-amber-300 font-mono font-semibold">Preview Conceito</span>
         </div>
 
         <div className="grid grid-cols-2 gap-2.5 my-2 flex-1">
@@ -38,35 +38,12 @@ function CustomMockupCanvas({ type }: { type: ProjectItem['customPreview'] }) {
     );
   }
 
-  if (type === 'jarvis') {
-    return (
-      <div className="w-full h-full bg-[#090b10] p-4 flex flex-col justify-between font-mono text-[11px] text-left select-none">
-        <div className="flex items-center justify-between text-emerald-400">
-          <span className="inline-flex items-center gap-1.5">
-            <Terminal className="w-3.5 h-3.5" /> jarvis-gateway@127.0.0.1:8082
-          </span>
-          <span className="px-2 py-0.5 rounded bg-emerald-500/15 text-[10px]">ONLINE</span>
-        </div>
-        <div className="space-y-1.5 text-gray-300 my-1">
-          <p className="text-purple-300">&gt; python jarvis.py --voice elevenlabs</p>
-          <p className="text-gray-400">[Claude Code] Conectado ao Obsidian Vault</p>
-          <p className="text-emerald-300">[OK] Leitura e automação de notas Markdown ativa</p>
-        </div>
-        <div className="flex gap-2 text-[10px] text-purple-200/80">
-          <span className="px-2 py-0.5 rounded bg-white/5 border border-white/10">Python</span>
-          <span className="px-2 py-0.5 rounded bg-white/5 border border-white/10">ElevenLabs TTS</span>
-          <span className="px-2 py-0.5 rounded bg-white/5 border border-white/10">Obsidian</span>
-        </div>
-      </div>
-    );
-  }
-
   return (
     <div className="w-full h-full bg-gradient-to-br from-[#090910] via-[#140b24] to-[#0b0b0b] p-4 flex flex-col items-center justify-center text-center select-none relative overflow-hidden">
       <div className="absolute inset-0 opacity-30 bg-[radial-gradient(#a855f7_1px,transparent_1px)] [background-size:16px_16px]" />
       <Sparkles className="w-6 h-6 text-purple-400 mb-2 relative z-10" />
       <p className="font-['VALORANT','Inter',sans-serif] text-lg tracking-wider text-purple-400 relative z-10">
-        DESENVOLVEDOR
+        PORTFÓLIO
       </p>
       <p className="text-[11px] text-gray-300 mt-1 relative z-10">
         3.200 estrelas WebGL · Cyber-Glass · PT-BR
