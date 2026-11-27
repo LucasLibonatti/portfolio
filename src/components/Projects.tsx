@@ -9,9 +9,9 @@ function CustomMockupCanvas({ type }: { type: ProjectItem['customPreview'] }) {
     <div className="w-full h-full bg-[#090d16] p-4 flex flex-col justify-between text-left select-none">
       <div className="flex items-center justify-between text-[11px] text-purple-300/90">
         <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-purple-500/20 border border-purple-400/40 text-purple-200 font-semibold">
-          <Video className="w-3 h-3" /> Em Desenvolvimento · Meet IA
+          <Video className="w-3 h-3" /> Em Desenvolvimento · 60%
         </span>
-        <span className="text-amber-300 font-mono font-semibold">Preview Conceito</span>
+        <span className="text-amber-300 font-mono font-semibold">Preview Live</span>
       </div>
 
       <div className="grid grid-cols-2 gap-2.5 my-2 flex-1">
