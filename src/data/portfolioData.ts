@@ -18,7 +18,7 @@ export interface ProjectItem {
   liveUrl?: string;
   githubUrl?: string;
   previewImage?: string;
-  customPreview?: 'entrevistai' | 'lexia';
+  customPreview?: 'entrevistai';
   description: string;
   stack: string[];
   primaryLabel: string;
@@ -142,30 +142,17 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: 'entrevistai',
     title: 'EntrevistAI',
-    category: 'Simulador de Entrevistas IA',
-    dateTag: 'NOV-2K26',
+    category: '85% · Em Desenvolvimento',
+    dateTag: '85% DEV',
     urlLabel: 'https://entrevist-ai-xi.vercel.app',
     liveUrl: 'https://entrevist-ai-xi.vercel.app',
     githubUrl: 'https://github.com/LucasLibonatti/EntrevistAI',
     customPreview: 'entrevistai',
     description:
-      'Simulador estilo Google Meet com Avatar 3D e sincronia labial (TalkingHead), voz neural PT-BR, Groq Whisper STT, leitura local de currículo PDF, LGPD e 28 testes Vitest.',
+      'Projeto em desenvolvimento (85% concluído): simulador estilo Google Meet com Avatar 3D e sincronia labial (TalkingHead), voz neural PT-BR, Groq Whisper STT, leitura local de PDF e LGPD.',
     stack: ['React 19', 'TypeScript', 'Hono', 'Neon PostgreSQL', 'Better Auth', 'TalkingHead 3D', 'Groq Whisper'],
-    primaryLabel: 'Ver ao Vivo',
+    primaryLabel: 'Ver Preview',
     secondaryLabel: 'GitHub',
-  },
-  {
-    id: 'lexia',
-    title: 'Lexia',
-    category: 'SaaS B2B · LegalTech IA',
-    dateTag: '70% DEV',
-    urlLabel: 'lexia://whatsapp-datajud-cnj',
-    customPreview: 'lexia',
-    description:
-      'Assistente virtual jurídico multi-tenant para WhatsApp: consulta movimentações reais na API Pública do DataJud (CNJ), traduz o juridiquês com travas éticas e inclui painel do escritório.',
-    stack: ['React 19', 'TypeScript', 'Tailwind v4', 'Hono', 'Neon PostgreSQL', 'DataJud CNJ', 'Groq API', 'Vitest'],
-    primaryLabel: 'Conversar Sobre',
-    secondaryLabel: 'Em Desenvolvimento',
     isConfidentialOrDev: true,
   },
 ];
