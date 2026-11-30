@@ -18,7 +18,7 @@ export interface ProjectItem {
   liveUrl?: string;
   githubUrl?: string;
   previewImage?: string;
-  customPreview?: 'entrevistai';
+  customPreview?: 'entrevistai' | 'lexia';
   description: string;
   stack: string[];
   primaryLabel: string;
@@ -134,25 +134,38 @@ export const PROJECTS: ProjectItem[] = [
     githubUrl: 'https://github.com/LucasLibonatti/MatchBook',
     previewImage: '/previews/matchbook-preview.jpg',
     description:
-      'Descoberta inteligente de livros em formato swipe: você escolhe 3 obras favoritas e a IA recomenda 10 títulos com % de match, justificativa editorial, filtros de estilo e Minha Biblioteca.',
-    stack: ['React 19', 'TypeScript', 'Vite 8', 'Tailwind v4', 'Framer Motion', 'Hono', 'Groq API', 'Google Books'],
+      'Descoberta literária em swipe 60fps: escolha 3 obras e receba 10 recomendações em carregamento progressivo 5+5, com capas HD (Apple Books + Google Books), filtros de estilo e Minha Biblioteca.',
+    stack: ['React 19', 'TypeScript', 'Vite 8', 'Tailwind v4', 'Framer Motion', 'Hono', 'Groq API', 'Vitest'],
     primaryLabel: 'Ver ao Vivo',
     secondaryLabel: 'GitHub',
   },
   {
     id: 'entrevistai',
     title: 'EntrevistAI',
-    category: '60% · Em Desenvolvimento',
-    dateTag: '60% DEV',
+    category: 'Simulador de Entrevistas IA',
+    dateTag: 'NOV-2K26',
     urlLabel: 'https://entrevist-ai-xi.vercel.app',
     liveUrl: 'https://entrevist-ai-xi.vercel.app',
     githubUrl: 'https://github.com/LucasLibonatti/EntrevistAI',
     customPreview: 'entrevistai',
     description:
-      'Projeto em desenvolvimento (60% concluído): simulador de entrevistas estilo Google Meet com 4 personas de IA (Llama 3.3 + Whisper STT), Neon PostgreSQL, Better Auth e relatório pós-entrevista estilo Chess.com.',
-    stack: ['React 19', 'TypeScript', 'Hono', 'Neon PostgreSQL', 'Better Auth', 'Groq Whisper', 'Vitest'],
-    primaryLabel: 'Ver Preview',
+      'Simulador estilo Google Meet com Avatar 3D e sincronia labial (TalkingHead), voz neural PT-BR, Groq Whisper STT, leitura local de currículo PDF, LGPD e 28 testes Vitest.',
+    stack: ['React 19', 'TypeScript', 'Hono', 'Neon PostgreSQL', 'Better Auth', 'TalkingHead 3D', 'Groq Whisper'],
+    primaryLabel: 'Ver ao Vivo',
     secondaryLabel: 'GitHub',
+  },
+  {
+    id: 'lexia',
+    title: 'Lexia',
+    category: 'SaaS B2B · LegalTech IA',
+    dateTag: '70% DEV',
+    urlLabel: 'lexia://whatsapp-datajud-cnj',
+    customPreview: 'lexia',
+    description:
+      'Assistente virtual jurídico multi-tenant para WhatsApp: consulta movimentações reais na API Pública do DataJud (CNJ), traduz o juridiquês com travas éticas e inclui painel do escritório.',
+    stack: ['React 19', 'TypeScript', 'Tailwind v4', 'Hono', 'Neon PostgreSQL', 'DataJud CNJ', 'Groq API', 'Vitest'],
+    primaryLabel: 'Conversar Sobre',
+    secondaryLabel: 'Em Desenvolvimento',
     isConfidentialOrDev: true,
   },
 ];

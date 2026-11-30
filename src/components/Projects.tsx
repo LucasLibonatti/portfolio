@@ -3,15 +3,40 @@ import { ArrowUpRight, Eye, Github, Lock, Mic, Video } from 'lucide-react';
 import { PROJECTS, type ProjectItem } from '../data/portfolioData';
 
 function CustomMockupCanvas({ type }: { type: ProjectItem['customPreview'] }) {
+  if (type === 'lexia') {
+    return (
+      <div className="w-full h-full bg-[#090d14] p-4 flex flex-col justify-between text-left select-none">
+        <div className="flex items-center justify-between text-[11px]">
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 font-semibold">
+            WhatsApp · DataJud CNJ
+          </span>
+          <span className="text-amber-300 font-mono font-semibold">70% · Multi-Tenant</span>
+        </div>
+        <div className="space-y-1.5 my-2 text-[10px]">
+          <div className="bg-white/5 border border-white/10 rounded-lg px-2.5 py-1.5 text-gray-300 w-fit">
+            Processo: 1004521-88.2023.8.26.0100
+          </div>
+          <div className="bg-emerald-500/15 border border-emerald-400/30 rounded-lg px-2.5 py-1.5 text-emerald-100 ml-auto max-w-[88%]">
+            Status: Conclusos para decisão — já está na mesa do juiz aguardando análise.
+          </div>
+        </div>
+        <div className="text-[10px] text-gray-400 flex justify-between">
+          <span>Parser Módulo 97 · LGPD</span>
+          <span>24 testes Vitest</span>
+        </div>
+      </div>
+    );
+  }
+
   if (type !== 'entrevistai') return null;
 
   return (
     <div className="w-full h-full bg-[#090d16] p-4 flex flex-col justify-between text-left select-none">
       <div className="flex items-center justify-between text-[11px] text-purple-300/90">
         <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-purple-500/20 border border-purple-400/40 text-purple-200 font-semibold">
-          <Video className="w-3 h-3" /> Em Desenvolvimento · 60%
+          <Video className="w-3 h-3" /> Google Meet IA · Avatar 3D
         </span>
-        <span className="text-amber-300 font-mono font-semibold">Preview Live</span>
+        <span className="text-emerald-400 font-mono font-semibold">100% · Produção</span>
       </div>
 
       <div className="grid grid-cols-2 gap-2.5 my-2 flex-1">
