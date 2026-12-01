@@ -144,8 +144,8 @@ export const PROJECTS: ProjectItem[] = [
     title: 'EntrevistAI',
     category: '85% · Em Desenvolvimento',
     dateTag: '85% DEV',
-    urlLabel: 'https://entrevist-ai-xi.vercel.app',
-    liveUrl: 'https://entrevist-ai-xi.vercel.app',
+    urlLabel: 'https://entrevist-ai-br.vercel.app',
+    liveUrl: 'https://entrevist-ai-br.vercel.app/',
     githubUrl: 'https://github.com/LucasLibonatti/EntrevistAI',
     customPreview: 'entrevistai',
     description:
